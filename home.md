@@ -6,6 +6,10 @@ This is the Wiki for Team 48
 
 [[_TOC_]]
 
+# Team Profiles
+
+[Celia Chan's Profile](Celia Chan's Profile)
+
 ## Important Files/Documents
 
-[Team Meeting Minutes](Team Minutes)
+[Team Meeting Minutes](Team%20Minutes)
