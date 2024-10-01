@@ -1,5 +1,3 @@
-# Team Minutes
-
 ## TA Group Meetings
 
 ## Team Meetings
