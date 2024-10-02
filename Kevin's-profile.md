@@ -22,6 +22,7 @@ Hello everyone, my name is King Ting Lam. **I prefer being called Kevin**. This 
 </summary>
 
 ![F1189729-9EC6-437C-84A4-84A22C0D87DA](uploads/a21a7a1d4d1fba360b63748e5e965f49/F1189729-9EC6-437C-84A4-84A22C0D87DA.jpg)
+I'm forced to put an image and this is the only thing I can think of XD
 
 </details>
 
