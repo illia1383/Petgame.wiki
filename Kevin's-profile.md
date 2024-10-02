@@ -14,6 +14,17 @@ Hello everyone, my name is King Ting Lam. **I prefer being called Kevin**. This 
 | Gaming | Chaotic environments | Food | • I sometimes may take a while to reply to messages and email, and that is usually because I'm either doing something else or don't have applications opened(It's not that I don't like u!) |
 | Coding | Rain | Music | • I wish I was better at understanding things and coding than I am right now... if you have some tips or advice relating to these subjects, I'm always happy to talk about it and to improve our knowledge and skills together! |
 
+<details>
+<summary>
+
+### Me irl
+
+</summary>
+
+![F1189729-9EC6-437C-84A4-84A22C0D87DA](uploads/a21a7a1d4d1fba360b63748e5e965f49/F1189729-9EC6-437C-84A4-84A22C0D87DA.jpg)
+
+</details>
+
 ## Contact
 
 You can find me by:
