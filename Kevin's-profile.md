@@ -1,4 +1,4 @@
-# Kevin Lam
+# **Kevin Lam**
 
 ## Table of contents
 
@@ -6,13 +6,27 @@
 
 ## Introduction
 
-Hello everyone, my name is King Ting Lam. I prefer being called Kevin. This is a wiki created for a project at Western University. I'm happy that you're here to visit my wiki. Here's a little about myself:
+Hello everyone, my name is King Ting Lam. **I prefer being called Kevin**. This is a wiki created for a project at Western University. I'm happy that you're here to visit my wiki. Here's a little about myself:
 
 | Hobbies | Dislikes | Likes | Interesting facts |
 |---------|----------|-------|-------------------|
 | Skiing | Bad smells | Dogs/Cats | • I have both Hong Kong and Canadian passport |
-| Gaming | Chaotic environments | Food | • I sometimes may take a while to reply to messages and email, and that's usually because I'm either doing something else or don't have these applications opened(It's not that I don't like u!) |
-| Coding | Rain | Music | • I wish I was better at understanding things and coding thing than I am right now... if you have some tips or advice relating to these subjects, I'm always happy to talk about it and to improve our knowledge and skills together! |
+| Gaming | Chaotic environments | Food | • I sometimes may take a while to reply to messages and email, and that is usually because I'm either doing something else or don't have applications opened(It's not that I don't like u!) |
+| Coding | Rain | Music | • I wish I was better at understanding things and coding than I am right now... if you have some tips or advice relating to these subjects, I'm always happy to talk about it and to improve our knowledge and skills together! |
+
+## Contact
+
+You can find me by:
+
+School email: klam344@uwo.ca
+
+Personal email: kevinlam0915@gmail.com
+
+Phone: 778-896-4966
+
+Discord: ac9265
+
+Github:
 
 ## Responsibilities
 
