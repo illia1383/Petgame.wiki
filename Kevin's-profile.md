@@ -6,7 +6,7 @@
 
 ## Introduction
 
-Hello everyone, my name is King Ting Lam. **I prefer being called Kevin**. This is a wiki created for a project at Western University. I'm happy that you're here to visit my wiki. Here's a little about myself:
+Hello everyone, my name is King Ting Lam. **I prefer being called Kevin**. This is a wiki created for a project at Western University. I am currently studying for a specialization in computer science as well as a minor in mathematics. I'm happy that you're here to visit my wiki. Here's a little about myself:
 
 | Hobbies | Dislikes | Likes | Interesting facts |
 |---------|----------|-------|-------------------|
