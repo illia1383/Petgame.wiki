@@ -1,6 +1,6 @@
 # Team 48 Home Page
 
-This is the Wiki for Team 48 where our documents will be stored. 
+This is the Wiki for Team 48 where our documents will be stored.
 
 ## Table of Contents
 
@@ -11,6 +11,12 @@ This is the Wiki for Team 48 where our documents will be stored.
 [Celia Chan's Profile](Celia%20Chan's%20Profile)
 
 [Kevin Lam's Profile](https://gitlab.sci.uwo.ca/courses/2024/09/COMPSCI2212/group48/-/wikis/Kevin's-profile)
+
+[Jonathan Peters](Jonathan Peters)
+
+[Illia Lotfalian](Illia Lotfalian)
+
+[James Wong](James Wong)
 
 ## Important Files/Documents
 
