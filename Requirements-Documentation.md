@@ -94,7 +94,7 @@ At least 5 screens in the applications, the mandatory which:
      * Score should start at 0 in a new game
      * Score must be displayed on screen
    * Pet Sprite
-     * Sprite should be based on current state(dead, angry, sleeping, blah blah blah)
+     * Sprite should be based on current state(dead, angry, sleeping, etc.)
      * Sprite should flip or do something periodically when you are AFK
    * Shortcuts/Commands
      * Like ‘esc’ for main menu or ‘f’ to feed food
