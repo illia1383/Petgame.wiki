@@ -4,7 +4,7 @@
 
 In today's digital age, children have limited exposure to real-world responsibilities. Through the nurturing of a virtual pet, we aim to teach kids the value of responsibility, empathy, and the importance of taking care of another being. We aim to add Health, Happiness, Hunger, and Exercise to help teach children what needs to be done to take proper care of their pet. On top of having a normal and hungry state, we also wish to teach children about patience, kindness and consideration by adding a sleeping, angry and dead state. 
 
-**Requirements for our project include:**
+#### **Requirements for our project include:**
 
 * Creating models of requirements and design from such a specification.
 * Using Java to implement the design and having to deal with decisions made earlier in the design process.
@@ -22,9 +22,8 @@ Regarding the actual game, the main focus is responsibility. Players will be res
 
 **References.**  A list of references to other documents that might provide context or otherwise assist in the understanding of this document. Any referencing style can be used so long as it is used consistently in your documents.
 
-* Tamagotchi
-* Nintendogs
-
+* [ ] Tamagotchi
+  * Nintendogs
 * [ ] Discuss with team next meeting
 
 # **Domain Analysis**
@@ -35,7 +34,7 @@ The software domain for our project is the domain of all video games and in spec
 
 ## **Functionality**
 
-**GUI (Graphical User Interface)**
+#### **GUI (Graphical User Interface)**
 
 At least 5 screens in the applications, the mandatory which:
 
@@ -114,7 +113,7 @@ At least 5 screens in the applications, the mandatory which:
    * Save/Load system must be designed in such as way that a player can have multiple pets that they can switch between by saving and then loading a new pet.
    * At least 3 slots for saving
 
-**Parental screen control**
+#### **Parental screen control**
 
 * The game should provide a separate area accessible via the main menu (requirement 3.1.2 Main Menu) that provides controls and statistics for the parent of the player. This screen should be password protected to prevent the player from accessing it. Can have a hardcoded password or pin; user accounts are **not** required.
 * Parental Limitations
@@ -126,8 +125,6 @@ At least 5 screens in the applications, the mandatory which:
   * The parent should have the option of resetting the total and average play times back to zero.
 * Revive pet
   * Parent should be able to select a save file or save slot (depending on how you implemented requirement 3.1.5) and revive the pet back to a normal state and with maximum values for each statistic.
-
-
 * Housekeeping & Error Handling
   * Basic housekeeping things must exist
   * the user must be able to exit your application cleanly and data must be saved correctly on exit such that it is available the next time the application is started
