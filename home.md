@@ -12,11 +12,11 @@ This is the Wiki for Team 48 where our documents will be stored.
 
 [Kevin Lam's Profile](https://gitlab.sci.uwo.ca/courses/2024/09/COMPSCI2212/group48/-/wikis/Kevin's-profile)
 
-[Jonathan Peters’ Profile](Jonathan%20Peters)
+[Jonathan Peters' Profile](https://gitlab.sci.uwo.ca/courses/2024/09/COMPSCI2212/group48/-/wikis/Jonathan-Peters'-Profile)
 
-[Illia Lotfalian's Profile](Illia%20Lotfalian)
+[Illia Lotfalian's Profile](https://gitlab.sci.uwo.ca/courses/2024/09/COMPSCI2212/group48/-/wikis/Illia-Lotfalian)
 
-[James Wong's Profile](James%20Wong)
+[James Wong's Profile](https://gitlab.sci.uwo.ca/courses/2024/09/COMPSCI2212/group48/-/wikis/James-Wong's-Profile)
 
 ## Important Files/Documents
 
@@ -24,6 +24,6 @@ This is the Wiki for Team 48 where our documents will be stored.
 
 [Team Meeting Minutes](Team%20Minutes)
 
-[Team Contract](Team Contract)
+[Team Contract](Team%20Contract)
 
-[Requirements Documentation](Requirements Documentation)
+[Requirements Documentation](Requirements%20Documentation)
