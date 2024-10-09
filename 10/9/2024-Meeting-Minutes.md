@@ -4,15 +4,15 @@
 
 ## Attendance
 
-* [ ] King Ting Lam
-* [ ] Illa Lotfalian
-* [ ] Jonathan Rhys Theoderich Peters
-* [ ] James Zachary
-* [ ] Celia Gi Lam Chan
+* [x] King Ting Lam
+* [x] Illa Lotfalian
+* [x] Jonathan Rhys Theoderich Peters
+* [x] James Zachary
+* [x] Celia Gi Lam Chan
 
 ## Discussions
 
-* Discussion 1
+* Discussion 
 * Point 1
 
 ## Tasks
