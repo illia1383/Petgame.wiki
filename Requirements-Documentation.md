@@ -1,3 +1,15 @@
+# Main Page
+
+#### **Project title: Pet simulator**
+
+**This is the required documentation for this project.**
+
+# Version table
+
+| Version | Date | Authors | Summary of changes |
+|---------|------|---------|--------------------|
+|  |  |  |  |
+
 # **Introduction**
 
 **Overview**.  This section provides an overview of the problem being solved by this software and the requirements of the system.  This should describe not only the overview from the project specification but also your specific game ideas and mechanics.
@@ -509,10 +521,7 @@ Choose to play tutorial 
 
 **exceptions**
 </td>
-<td>
-
-No time left to play(Parental Controls)
-</td>
+<td>No time left to play(Parental Controls)</td>
 </tr>
 <tr>
 <td>
