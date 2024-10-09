@@ -38,31 +38,6 @@ Regarding the actual game, the main focus is responsibility. Players will be res
   * Nintendogs
 * [ ] Discuss with team next meeting
 
-# Version Table
-
-<table>
-<tr>
-<td>Version </td>
-<td>Date</td>
-<td>Authors</td>
-<td>Summary of changes</td>
-</tr>
-<tr>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-</tr>
-</table>
-
 # **Domain Analysis**
 
 The software domain for our project is the domain of all video games and in specific other pet type games like Tamagotchi or Nintendogs. All of these games have similar target demographics of both male and female between the ages of 10-40, with a slight emphasis towards girls between the ages of 10-25. This project does fall in a subdomain, with the larger domain being all video games and the subdomain being social simulation games. Some common issues found in other games in this subdomain are an over obsession with taking care of your pet or people or whatever the core mechanic of the game may be, to the point of losing out on real life experiences. Many people, especially those of a younger demographic, may also feel a parasocial bond to their characters leading to increased stress, anxiety and even depression. A third issue is less user related and is being able to carve your own niche in the oversaturated industry. Life simulation games have been around for years and many classics such as Sims 4 are near impossible to compete with. Some possible solutions to the first two include no penalty for death and making it hard for a pet to die in the first place, giving users the ability to take time away from the game without losing their pet. The solution to the last issue is harder and requires the developers to come up with a feature that gives them a distinct edge over the more well established games. With a better understanding of the domain of our game we can look at other established games in the industry to take inspiration from and can find features missing from these games that could give us a competitive edge allowing for the creation of a more complete and satisfying game. 
