@@ -26,6 +26,31 @@ Regarding the actual game, the main focus is responsibility. Players will be res
   * Nintendogs
 * [ ] Discuss with team next meeting
 
+# Version Table
+
+<table>
+<tr>
+<td>Version </td>
+<td>Date</td>
+<td>Authors</td>
+<td>Summary of changes</td>
+</tr>
+<tr>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+</table>
+
 # **Domain Analysis**
 
 The software domain for our project is the domain of all video games and in specific other pet type games like Tamagotchi or Nintendogs. All of these games have similar target demographics of both male and female between the ages of 10-40, with a slight emphasis towards girls between the ages of 10-25. This project does fall in a subdomain, with the larger domain being all video games and the subdomain being social simulation games. Some common issues found in other games in this subdomain are an over obsession with taking care of your pet or people or whatever the core mechanic of the game may be, to the point of losing out on real life experiences. Many people, especially those of a younger demographic, may also feel a parasocial bond to their characters leading to increased stress, anxiety and even depression. A third issue is less user related and is being able to carve your own niche in the oversaturated industry. Life simulation games have been around for years and many classics such as Sims 4 are near impossible to compete with. Some possible solutions to the first two include no penalty for death and making it hard for a pet to die in the first place, giving users the ability to take time away from the game without losing their pet. The solution to the last issue is harder and requires the developers to come up with a feature that gives them a distinct edge over the more well established games. With a better understanding of the domain of our game we can look at other established games in the industry to take inspiration from and can find features missing from these games that could give us a competitive edge allowing for the creation of a more complete and satisfying game. 
@@ -209,6 +234,922 @@ At least 5 screens in the applications, the mandatory which:
 </table>
 
 ### Use Cases
+
+<table>
+<tr>
+<td>
+
+**Use case**
+</td>
+<td>Start a new game </td>
+</tr>
+<tr>
+<td>
+
+**Primary actor**
+</td>
+<td>Player</td>
+</tr>
+<tr>
+<td>
+
+**Secondary actor** 
+</td>
+<td>None</td>
+</tr>
+<tr>
+<td>
+
+**Goal in context** 
+</td>
+<td>To start a new game </td>
+</tr>
+<tr>
+<td>
+
+**Preconditions** 
+</td>
+<td>Not timed out(works with parental controls) </td>
+</tr>
+<tr>
+<td>
+
+**trigger**
+</td>
+<td>The player decides to start a new game </td>
+</tr>
+<tr>
+<td>
+
+**scenario**
+</td>
+<td>
+
+1.Player is on the mainscreen 
+
+2.Player starts a new game 
+
+3\. chooses tutorial 
+
+4.Player picks a pet
+
+5.game starts
+</td>
+</tr>
+<tr>
+<td>
+
+**alternatives**
+</td>
+<td>Chooses tutorial or not </td>
+</tr>
+<tr>
+<td>
+
+**exceptions**
+</td>
+<td>No time left to play(Parental Controls)</td>
+</tr>
+<tr>
+<td>
+
+**priority**
+</td>
+<td>Highest</td>
+</tr>
+<tr>
+<td>
+
+**Frequency of use**
+</td>
+<td>Not often</td>
+</tr>
+<tr>
+<td>
+
+**Open issues**
+</td>
+<td>How many new saves can a player have</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+**Use case**
+</td>
+<td>Load Game</td>
+</tr>
+<tr>
+<td>
+
+**Primary actor**
+</td>
+<td>Player</td>
+</tr>
+<tr>
+<td>
+
+**Secondary actor** 
+</td>
+<td>None</td>
+</tr>
+<tr>
+<td>
+
+**Goal in context** 
+</td>
+<td>To load the previous save </td>
+</tr>
+<tr>
+<td>
+
+**Preconditions** 
+</td>
+<td>
+
+Not timed out(works with parental controls)
+
+Have a previous save to load 
+</td>
+</tr>
+<tr>
+<td>
+
+**trigger**
+</td>
+<td>The player decides to load a save</td>
+</tr>
+<tr>
+<td>
+
+**scenario**
+</td>
+<td>
+
+1.Player is on the mainscreen 
+
+2.Player loads a save
+
+3.Game resumes
+</td>
+</tr>
+<tr>
+<td>
+
+**alternatives**
+</td>
+<td>No alternatives</td>
+</tr>
+<tr>
+<td>
+
+**exceptions**
+</td>
+<td>
+
+No time left to play(Parental Controls)
+
+No previous saves
+</td>
+</tr>
+<tr>
+<td>
+
+**priority**
+</td>
+<td>Highest</td>
+</tr>
+<tr>
+<td>
+
+**Frequency of use**
+</td>
+<td>Multiple times a day</td>
+</tr>
+<tr>
+<td>
+
+**Open issues**
+</td>
+<td>How many new saves can a player have</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+**Use case**
+</td>
+<td>Open tutorial</td>
+</tr>
+<tr>
+<td>
+
+**Primary actor**
+</td>
+<td>Player</td>
+</tr>
+<tr>
+<td>
+
+**Secondary actor** 
+</td>
+<td>None</td>
+</tr>
+<tr>
+<td>
+
+**Goal in context** 
+</td>
+<td>To teach the player the game </td>
+</tr>
+<tr>
+<td>
+
+**Preconditions** 
+</td>
+<td>
+
+Not timed out(works with parental controls)
+
+Choose to play tutorial 
+</td>
+</tr>
+<tr>
+<td>
+
+**trigger**
+</td>
+<td>The player decides to open tutorial </td>
+</tr>
+<tr>
+<td>
+
+**scenario**
+</td>
+<td>
+
+1.Player is on the mainscreen 
+
+2.Player opens tutorial 
+</td>
+</tr>
+<tr>
+<td>
+
+**alternatives**
+</td>
+<td>No alternatives</td>
+</tr>
+<tr>
+<td>
+
+**exceptions**
+</td>
+<td>
+
+No time left to play(Parental Controls)
+</td>
+</tr>
+<tr>
+<td>
+
+**priority**
+</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>
+
+**Frequency of use**
+</td>
+<td>Rare </td>
+</tr>
+<tr>
+<td>
+
+**Open issues**
+</td>
+<td>How long, and how many things to display in the tutorial </td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+**Use case**
+</td>
+<td>Interact with pet </td>
+</tr>
+<tr>
+<td>
+
+**Primary actor**
+</td>
+<td>Player</td>
+</tr>
+<tr>
+<td>
+
+**Secondary actor** 
+</td>
+<td>None</td>
+</tr>
+<tr>
+<td>
+
+**Goal in context** 
+</td>
+<td>Interact with pet </td>
+</tr>
+<tr>
+<td>
+
+**Preconditions** 
+</td>
+<td>
+
+Not timed out(works with parental controls) 
+
+Not dead(Applies to all). While one task is being done no other tasks can be done at the same time
+
+1. Bed — Sleep must not be maxed
+2. Feed — Food in inventory, food not maxed
+3. Gifts – Have in inventory
+4. Take to vet — Not on cool down
+5. Play — Not on cool down
+6. Exercise — sleepiness and hunger values but increases their health points
+</td>
+</tr>
+<tr>
+<td>
+
+**trigger**
+</td>
+<td>The player decides to interact with pet </td>
+</tr>
+<tr>
+<td>
+
+**scenario**
+</td>
+<td>
+
+1\. player is an active game 
+
+2\. The player chooses to interact with the pet 
+
+3\. If all preconditions are met and there are no exceptions the command goes through 
+</td>
+</tr>
+<tr>
+<td>
+
+**alternatives**
+</td>
+<td>No alternatives</td>
+</tr>
+<tr>
+<td>
+
+**exceptions**
+</td>
+<td>
+
+No time left to play(Parental Controls)
+
+**Dead State**: No commands.
+
+**Sleeping State**: No commands.
+
+**Angry State:** Give Gift and Play
+
+**Hungry State**: All commands
+
+**Normal State**: All commands.
+</td>
+</tr>
+<tr>
+<td>
+
+**priority**
+</td>
+<td>Highest</td>
+</tr>
+<tr>
+<td>
+
+**Frequency of use**
+</td>
+<td>Most used </td>
+</tr>
+<tr>
+<td>
+
+**Open issues**
+</td>
+<td>
+
+Will new commands/features be added?
+
+How will the new commands work with previous 
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+**Use case**
+</td>
+<td>Access Inventory </td>
+</tr>
+<tr>
+<td>
+
+**Primary actor**
+</td>
+<td>Player</td>
+</tr>
+<tr>
+<td>
+
+**Secondary actor** 
+</td>
+<td>None</td>
+</tr>
+<tr>
+<td>
+
+**Goal in context** 
+</td>
+<td>To open and interact with inventory items </td>
+</tr>
+<tr>
+<td>
+
+**Preconditions** 
+</td>
+<td>
+
+Not timed out(works with parental controls)
+
+In an active game 
+</td>
+</tr>
+<tr>
+<td>
+
+**trigger**
+</td>
+<td>The player decides to open an inventory </td>
+</tr>
+<tr>
+<td>
+
+**scenario**
+</td>
+<td>1.Player opens inventory </td>
+</tr>
+<tr>
+<td>
+
+**alternatives**
+</td>
+<td>No alternatives</td>
+</tr>
+<tr>
+<td>
+
+**exceptions**
+</td>
+<td>
+
+No time left to play(Parental Controls)
+
+Not in an active game 
+</td>
+</tr>
+<tr>
+<td>
+
+**priority**
+</td>
+<td>Highest</td>
+</tr>
+<tr>
+<td>
+
+**Frequency of use**
+</td>
+<td>Several times a day</td>
+</tr>
+<tr>
+<td>
+
+**Open issues**
+</td>
+<td>How to get new items, limit of the inventory</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+**Use case**
+</td>
+<td>Set time settings </td>
+</tr>
+<tr>
+<td>
+
+**Primary actor**
+</td>
+<td>parent</td>
+</tr>
+<tr>
+<td>
+
+**Secondary actor** 
+</td>
+<td>None</td>
+</tr>
+<tr>
+<td>
+
+**Goal in context** 
+</td>
+<td>Configure time settings</td>
+</tr>
+<tr>
+<td>
+
+**Preconditions** 
+</td>
+<td>Must enter a valid password </td>
+</tr>
+<tr>
+<td>
+
+**trigger**
+</td>
+<td>The parent decides to configure time settings</td>
+</tr>
+<tr>
+<td>
+
+**scenario**
+</td>
+<td>
+
+1\. The parent is on parental controls 
+
+2.Enters password 
+
+3\. Sets time settings 
+</td>
+</tr>
+<tr>
+<td>
+
+**alternatives**
+</td>
+<td>No alternatives</td>
+</tr>
+<tr>
+<td>
+
+**exceptions**
+</td>
+<td>Incorrect password </td>
+</tr>
+<tr>
+<td>
+
+**priority**
+</td>
+<td>low</td>
+</tr>
+<tr>
+<td>
+
+**Frequency of use**
+</td>
+<td>Not often </td>
+</tr>
+<tr>
+<td>
+
+**Open issues**
+</td>
+<td>The specific time constraints</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+**Use case**
+</td>
+<td>View player statistics </td>
+</tr>
+<tr>
+<td>
+
+**Primary actor**
+</td>
+<td>parent</td>
+</tr>
+<tr>
+<td>
+
+**Secondary actor** 
+</td>
+<td>None</td>
+</tr>
+<tr>
+<td>
+
+**Goal in context** 
+</td>
+<td>To view the player's statistics </td>
+</tr>
+<tr>
+<td>
+
+**Preconditions** 
+</td>
+<td>There must be a player with statistics </td>
+</tr>
+<tr>
+<td>
+
+**trigger**
+</td>
+<td>The parent decides to view player statistics </td>
+</tr>
+<tr>
+<td>
+
+**scenario**
+</td>
+<td>
+
+1\. The parent is on parental controls 
+
+2\. Enters password 
+
+3\. Views player's statistics 
+</td>
+</tr>
+<tr>
+<td>
+
+**alternatives**
+</td>
+<td>No alternatives</td>
+</tr>
+<tr>
+<td>
+
+**exceptions**
+</td>
+<td>Incorrect password </td>
+</tr>
+<tr>
+<td>
+
+**priority**
+</td>
+<td>low</td>
+</tr>
+<tr>
+<td>
+
+**Frequency of use**
+</td>
+<td>Not often </td>
+</tr>
+<tr>
+<td>
+
+**Open issues**
+</td>
+<td>What statistics to display </td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+**Use case**
+</td>
+<td>Revive pets </td>
+</tr>
+<tr>
+<td>
+
+**Primary actor**
+</td>
+<td>parent</td>
+</tr>
+<tr>
+<td>
+
+**Secondary actor** 
+</td>
+<td>None</td>
+</tr>
+<tr>
+<td>
+
+**Goal in context** 
+</td>
+<td>To revive dead pets </td>
+</tr>
+<tr>
+<td>
+
+**Preconditions** 
+</td>
+<td>
+
+Must enter a valid password 
+
+There must be a pet to revive 
+</td>
+</tr>
+<tr>
+<td>
+
+**trigger**
+</td>
+<td>The parent decides to Revive a player's pet </td>
+</tr>
+<tr>
+<td>
+
+**scenario**
+</td>
+<td>
+
+1\. The parent is on parental controls 
+
+2\. Enters password 
+
+3\. Selects which pet to revive(if there are several)
+
+4\. Reives the chosen pet 
+</td>
+</tr>
+<tr>
+<td>
+
+**alternatives**
+</td>
+<td>No alternatives</td>
+</tr>
+<tr>
+<td>
+
+**exceptions**
+</td>
+<td>Incorrect password </td>
+</tr>
+<tr>
+<td>
+
+**priority**
+</td>
+<td>low</td>
+</tr>
+<tr>
+<td>
+
+**Frequency of use**
+</td>
+<td>Not often </td>
+</tr>
+<tr>
+<td>
+
+**Open issues**
+</td>
+<td>The specific time constraints</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+**Use case**
+</td>
+<td>Visit Shop</td>
+</tr>
+<tr>
+<td>
+
+**Primary actor**
+</td>
+<td>Player</td>
+</tr>
+<tr>
+<td>
+
+**Secondary actor** 
+</td>
+<td>None</td>
+</tr>
+<tr>
+<td>
+
+**Goal in context** 
+</td>
+<td>To buy items </td>
+</tr>
+<tr>
+<td>
+
+**Preconditions** 
+</td>
+<td>
+
+Must enter a valid password 
+
+User must be in an active game 
+</td>
+</tr>
+<tr>
+<td>
+
+**trigger**
+</td>
+<td>The user decides to visit the shop </td>
+</tr>
+<tr>
+<td>
+
+**scenario**
+</td>
+<td>
+
+1\. The player is in game
+
+2\. The user clicks on the shop 
+
+3\. Once in the shop the user can optionally buy items if they have enough points
+</td>
+</tr>
+<tr>
+<td>
+
+**alternatives**
+</td>
+<td>No alternatives</td>
+</tr>
+<tr>
+<td>
+
+**exceptions**
+</td>
+<td>Not in game</td>
+</tr>
+<tr>
+<td>
+
+**priority**
+</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>
+
+**Frequency of use**
+</td>
+<td>Semi-frequently</td>
+</tr>
+<tr>
+<td>
+
+**Open issues**
+</td>
+<td>
+
+How you get points
+
+How much the points are worth
+</td>
+</tr>
+</table>
 
 ### Activity Diagrams
 
