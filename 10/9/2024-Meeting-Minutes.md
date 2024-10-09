@@ -12,16 +12,16 @@
 
 ## Discussions
 
-* Discussion 
+* Discussion
 * Point 1
 
 ## Tasks
 
 * King Ting Lam
   * Task 1
-* Illa Lotfalian
+* Illia Lotfalian
   * Task 1
-* Janathan Peters
+* Jonathan Peters
   * Task 1
 * James Zachary
   * Task 1
@@ -33,6 +33,17 @@
 
 ## Notes
 
-Optional, add as u please
+### Extra Functional requirement
+
+* Store to buy items for your pet
+* use coins to purchase from the store
+* Earn coins from interacting with your pet
+* all interactions have different coin values based on the pet's personality
+
+### Progress Check
+
+* adding two more use cases, Access Inventory and Visit Shop
+* King assigned to summary
+* updated references
 
 </div>
