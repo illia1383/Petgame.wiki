@@ -46,4 +46,9 @@
 * King assigned to summary
 * updated references
 
+### Chosen Pets (subject to change)
+- dog
+- cat
+- bird
+
 </div>
