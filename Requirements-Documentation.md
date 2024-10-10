@@ -2,13 +2,25 @@
 
 #### **Project title: Pet simulator**
 
+**Team 48 members:**
+
+King Ting Lam
+
+James Wong
+
+Jonathan Peters
+
+Illia Lotfalian
+
+Celia Chan
+
 **This is the required documentation for this project.**
 
 # Version table
 
 | Version | Date | Authors | Summary of changes |
 |---------|------|---------|--------------------|
-|  |  |  |  |
+| 1.0 | Oct 9. 2024 | All | All has been added to wiki |
 
 # **Introduction**
 
@@ -34,15 +46,15 @@ Regarding the actual game, the main focus is responsibility. Players will be res
 
 **References.**  A list of references to other documents that might provide context or otherwise assist in the understanding of this document. Any referencing style can be used so long as it is used consistently in your documents.
 
-* [ ] Tamagotchi
-  * Nintendogs
-* [ ] Discuss with team next meeting
+* Nintendogs
+* Sims 4
+* QQ pets
 
 # **Domain Analysis**
 
 The software domain for our project is the domain of all video games and in specific other pet type games like Tamagotchi or Nintendogs. All of these games have similar target demographics of both male and female between the ages of 10-40, with a slight emphasis towards girls between the ages of 10-25. This project does fall in a subdomain, with the larger domain being all video games and the subdomain being social simulation games. Some common issues found in other games in this subdomain are an over obsession with taking care of your pet or people or whatever the core mechanic of the game may be, to the point of losing out on real life experiences. Many people, especially those of a younger demographic, may also feel a parasocial bond to their characters leading to increased stress, anxiety and even depression. A third issue is less user related and is being able to carve your own niche in the oversaturated industry. Life simulation games have been around for years and many classics such as Sims 4 are near impossible to compete with. Some possible solutions to the first two include no penalty for death and making it hard for a pet to die in the first place, giving users the ability to take time away from the game without losing their pet. The solution to the last issue is harder and requires the developers to come up with a feature that gives them a distinct edge over the more well established games. With a better understanding of the domain of our game we can look at other established games in the industry to take inspiration from and can find features missing from these games that could give us a competitive edge allowing for the creation of a more complete and satisfying game. 
 
-# **Functional Requirements**
+# **Functional Requirements(King Lam)**
 
 ## **Functionality**
 
@@ -1137,7 +1149,9 @@ How much the points are worth
 
 ### Activity Diagrams
 
-### Use Case Diagram
+### Use Case Diagram (King Ting Lam)
+
+![Use Case Diagram-1.jpg](uploads/bdfaced169aba3036f6dc3c69a9fa6d0/Use_Case_Diagram-1.jpg)
 
 # **Non-Functional Requirements**
 
@@ -1164,3 +1178,15 @@ How much the points are worth
 21. The application must be **designed with software engineering principles in mind**.
 
 # **Summary**
+
+**Technical Jargons:**
+
+**Functional requirements**: Requirements that must exist in the game, the main objectives of the project
+
+**Non-functional requirements:** Requirements that are important to note about, but not necessarily the object
+
+**JavaFX**: A software in Java that is primarily used for mouse-based interacts in software
+
+In summary, we are trying to create a virtual pet game. The main objective of the game is to keep your pet alive as long as you can while trying to accumulate as much score possible. In the game, players can interact with their pets to earn points that they can use to buy items in the store. These items are separated into food items and utility items that all vary in price and effect. Pets all have different attributes that differentiate them from each other, for instance, some may react to pets better than other pets, thus giving the player more points if they give them a pet. In order to allow mouse-based interaction, we will be using JavaFX. For more details in functional and non-functional requirements, please see the table of content and redirect yourself into the corresponding sections:
+
+[[_TOC_]]
