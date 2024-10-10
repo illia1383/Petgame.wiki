@@ -52,7 +52,11 @@ Regarding the actual game, the main focus is responsibility. Players will be res
 
 # **Domain Analysis**
 
-The software domain for our project is the domain of all video games and in specific other pet type games like Tamagotchi or Nintendogs. All of these games have similar target demographics of both male and female between the ages of 10-40, with a slight emphasis towards girls between the ages of 10-25. This project does fall in a subdomain, with the larger domain being all video games and the subdomain being social simulation games. Some common issues found in other games in this subdomain are an over obsession with taking care of your pet or people or whatever the core mechanic of the game may be, to the point of losing out on real life experiences. Many people, especially those of a younger demographic, may also feel a parasocial bond to their characters leading to increased stress, anxiety and even depression. A third issue is less user related and is being able to carve your own niche in the oversaturated industry. Life simulation games have been around for years and many classics such as Sims 4 are near impossible to compete with. Some possible solutions to the first two include no penalty for death and making it hard for a pet to die in the first place, giving users the ability to take time away from the game without losing their pet. The solution to the last issue is harder and requires the developers to come up with a feature that gives them a distinct edge over the more well established games. With a better understanding of the domain of our game we can look at other established games in the industry to take inspiration from and can find features missing from these games that could give us a competitive edge allowing for the creation of a more complete and satisfying game. 
+The software domain for our project is the domain of all video games and specific other pet-type games like Tamagotchi or Nintendogs. All of these games have similar target demographics of both males and females between the ages of 10-40, with a slight emphasis on girls between the ages of 10-25. This project does fall into a subdomain, with the larger domain being all video games and the subdomain being social simulation games. 
+
+Some common issues found in other games in this subdomain are an obsession with taking care of your pet or people or whatever the core mechanic of the game may be, to the point of losing out on real-life experiences. Many people, especially those of a younger demographic, may also feel a parasocial bond to their characters leading to increased stress, anxiety, and even depression. A third issue is less user-related and is being able to carve your own niche in the oversaturated industry. Life simulation games have been around for years and many classics such as Sims 4 are nearly impossible to compete with. 
+
+Some possible solutions to the first two include no penalty for death and an easy mode that makes it hard for a pet to die in the first place, giving users the ability to take time away from the game without losing their pet. The solution to the last issue is harder and requires the developers to come up with a feature that gives them a distinct edge over the more well-established games. For example, we plan on implementing a shop feature allowing the user to buy cool items to have more in-depth interactions with their pet. With a better understanding of the domain of our game, we can look at other established games in the industry to take inspiration from and can find features missing from these games that could give us a competitive edge allowing for the creation of a more complete and satisfying game. 
 
 # **Functional Requirements(King Lam)**
 
@@ -491,7 +495,7 @@ Choose to play tutorial 
 </td>
 <td>
 
-1\. Player is on the mainscreen 
+1\. Player is on the mainscreen
 
 2\. Player selects new game
 
@@ -1155,6 +1159,7 @@ How much the points are worth
 </table>
 
 ### Activity Diagrams
+
 ![Activity_Diagram](uploads/13cae6a41a3b8e7297af92f65fdfec5c/Activity_Diagram.jpg)
 
 ### Use Case Diagram (King Ting Lam)
