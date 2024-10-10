@@ -24,7 +24,7 @@ Celia Chan
 
 # **Introduction**
 
-**Overview**.  This section provides an overview of the problem being solved by this software and the requirements of the system.  This should describe not only the overview from the project specification but also your specific game ideas and mechanics.
+#### **Overview** 
 
 In today's digital age, children have limited exposure to real-world responsibilities. Through the nurturing of a virtual pet, we aim to teach kids the value of responsibility, empathy, and the importance of taking care of another being. We aim to add Health, Happiness, Hunger, and Exercise to help teach children what needs to be done to take proper care of their pet. On top of having a normal and hungry state, we also wish to teach children about patience, kindness and consideration by adding a sleeping, angry and dead state. 
 
@@ -38,13 +38,13 @@ In today's digital age, children have limited exposure to real-world responsibil
 * Reflecting on good/bad design decisions made over the course of the project.
 * Specific game ideas and mechanics ? - Discuss with team next meeting
 
-**Objectives**.  This section outlines the general objectives of the project and your specific game. This should include both the objectives of the project and the objectives of the game.
+#### **Objectives**.  
 
 This project aims to apply the principles of software engineering towards a real-world problem. This will be done with the use of detailed models, such as UML and Activity diagrams, for our specific designs, a proper graphical user interface, using efficient Java code while making our design decision earlier as a team. Reflections of good or bad design decisions will be made over the course of this project.
 
 Regarding the actual game, the main focus is responsibility. Players will be responsible for taking care of their virtual pet by meeting its needs, such as feeding, exercising, and providing emotional support. This will be done using various gaming mechanics such as rewards, levels, and progression to make learning and caretaking both fun and educational. Unlike other virtual pet games, the game’s complexity evolves as the player progresses, ensuring that children are constantly learning new skills related to caretaking responsibility. Overall the game will aim to create a strong bond between the player and the virtual pet, encouraging the development of compassion and understanding.
 
-**References.**  A list of references to other documents that might provide context or otherwise assist in the understanding of this document. Any referencing style can be used so long as it is used consistently in your documents.
+#### **References.** 
 
 * Nintendogs
 * Sims 4
