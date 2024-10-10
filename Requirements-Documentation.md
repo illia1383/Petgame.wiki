@@ -232,7 +232,7 @@ At least 5 screens in the applications, the mandatory which:
 </tr>
 </table>
 
-### Use Cases
+## **Use Cases**
 
 <table>
 <tr>
