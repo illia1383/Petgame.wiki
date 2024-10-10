@@ -24,7 +24,7 @@ Celia Chan
 
 # **Introduction**
 
-#### **Overview** 
+#### **Overview**
 
 In today's digital age, children have limited exposure to real-world responsibilities. Through the nurturing of a virtual pet, we aim to teach kids the value of responsibility, empathy, and the importance of taking care of another being. We aim to add Health, Happiness, Hunger, and Exercise to help teach children what needs to be done to take proper care of their pet. On top of having a normal and hungry state, we also wish to teach children about patience, kindness and consideration by adding a sleeping, angry and dead state. 
 
@@ -38,7 +38,7 @@ In today's digital age, children have limited exposure to real-world responsibil
 * Reflecting on good/bad design decisions made over the course of the project.
 * Specific game ideas and mechanics ? - Discuss with team next meeting
 
-#### **Objectives**.  
+#### **Objectives**. 
 
 This project aims to apply the principles of software engineering towards a real-world problem. This will be done with the use of detailed models, such as UML and Activity diagrams, for our specific designs, a proper graphical user interface, using efficient Java code while making our design decision earlier as a team. Reflections of good or bad design decisions will be made over the course of this project.
 
@@ -232,7 +232,7 @@ At least 5 screens in the applications, the mandatory which:
 </tr>
 </table>
 
-## **Use Cases**
+### Use Cases
 
 <table>
 <tr>
@@ -491,9 +491,11 @@ Choose to play tutorial 
 </td>
 <td>
 
-1.Player is on the mainscreen 
+1\. Player is on the mainscreen 
 
-2.Player opens tutorial 
+2\. Player selects new game
+
+3.Player opens tutorial
 </td>
 </tr>
 <tr>
@@ -710,7 +712,12 @@ In an active game 
 
 **scenario**
 </td>
-<td>1.Player opens inventory </td>
+<td>
+
+1.Player is in active game
+
+2.Player opens inventory 
+</td>
 </tr>
 <tr>
 <td>
@@ -1003,7 +1010,7 @@ There must be a pet to revive 
 
 3\. Selects which pet to revive(if there are several)
 
-4\. Reives the chosen pet 
+4\. Revive the chosen pet 
 </td>
 </tr>
 <tr>
@@ -1148,6 +1155,7 @@ How much the points are worth
 </table>
 
 ### Activity Diagrams
+![Activity_Diagram](uploads/13cae6a41a3b8e7297af92f65fdfec5c/Activity_Diagram.jpg)
 
 ### Use Case Diagram (King Ting Lam)
 
