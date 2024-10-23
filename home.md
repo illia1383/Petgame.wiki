@@ -27,3 +27,5 @@ This is the Wiki for Team 48 where our documents will be stored.
 [Team Contract](Team%20Contract)
 
 [Requirements Documentation](Requirements%20Documentation)
+
+[Design Documentation](Design Documentation)
