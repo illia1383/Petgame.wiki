@@ -1,4 +1,4 @@
-# Meeting at dd/mm/yyyy
+# Meeting at 9/25/2024
 
 <div>
 
@@ -51,7 +51,7 @@
     * Sleeping State: No commands. 
     * Angry State: Give Gift and Play 
     * Hungry State: All commands. 
-    *  Normal State: All commands.
+    * Normal State: All commands.
   * Player Inventory
     1. Food Items
     2. Gift items
