@@ -17,5 +17,3 @@
 ## **_Optional:_ Additional Diagrams**
 
 ## **Summary**
-
-## **Project Management**
