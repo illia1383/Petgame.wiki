@@ -10,21 +10,34 @@
 
 ## Discussions
 
-Design Documentation 
+Design Documentation
+
+* main page
+* introduction
+  * overview
+  * objectives
+  * references
+* class diagram
+* user interface mockup
+* file format
+* development environment
+* patterns
+* optimal: additional diagrams
+* summary
 
 ## Tasks
 
-* King Ting Lam
-  * 
-* Illia Lotfalian
-  * 
-* Jonathan Peters
-  * 
-* James Zachary
-  * 
-* Celia Gi Lam Chan
-  * 
+* King Ting Lam \*
+  * 1, 2, 5, 6, 7, 8, 9
+* Illia Lotfalian \*
+  * 3 
+* Jonathan Peters \*
+  * 3
+* James Zachary \*
+  * 4
+* Celia Gi Lam Chan \*
+  * 4
 
 ## Notes
 
-### 
+### using figma 
