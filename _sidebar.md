@@ -10,3 +10,4 @@
 
 * [Team Contract](Team%20Contract)
 * [Requirements Documentation](Requirements%20Documentation)
+* [Meeting Minutes](https://gitlab.sci.uwo.ca/courses/2024/09/COMPSCI2212/group48/-/wikis/Team%20Minutes)
