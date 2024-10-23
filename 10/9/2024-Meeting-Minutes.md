@@ -1,4 +1,4 @@
-# Meeting at dd/mm/yyyy
+# Meeting at 23/10/2024
 
 <div>
 
@@ -47,6 +47,7 @@
 * updated references
 
 ### Chosen Pets (subject to change)
+
 - dog
 - cat
 - bird
