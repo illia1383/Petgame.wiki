@@ -4,7 +4,7 @@
 
 ### Meetings:
 
-* Meetings will be held every Wednesday on Discord at 3:45 to 4:20, except on weeks we have quizzes in class
+* Meetings will be held every Wednesday on Discord at 3:45 to 4:20, except on weeks we have quizzes in class. If we have quizzes we will hold the meeting on Thursdays at the same time.
 * Minutes will be done by James Wong
 * The length of the meetings is 20-30 mins, and can be increased as needed. The limit will be held to the duration of the class. 
 
