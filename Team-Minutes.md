@@ -6,6 +6,6 @@
 ## Team Meetings
 
 * [09/25/2024 Meeting Minutes](09/25/2024%20Meeting%20Minutes)
-* [10/2/2024 Meeting Minutes](10/2/2024 Meeting Minutes)
+* [10/3/2024 Meeting Minutes](10/3/2024%20Meeting%20Minutes)
 * [10/9/2024 Meeting Minutes](10/9/2024%20Meeting%20Minutes)
 * [10/23/2024 Meeting Minutes](10/23/2024%20Meeting%20Minutes)
