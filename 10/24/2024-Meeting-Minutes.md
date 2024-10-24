@@ -14,8 +14,6 @@ Updated the TA about the start of the Design Documentation and how we split up t
 
 Updated ta team meeting minutes
 
-## Tasks
-
 ## Notes
 
-We haven't decided on optional functional requirements yet, will talk about it more.
+Remind all our teammates to be present at the TA Meetings
