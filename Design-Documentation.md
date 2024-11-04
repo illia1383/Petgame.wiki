@@ -1,6 +1,8 @@
 # Design Documentation
 
-The purpose of this documentation is to document the functional and non-functional requirements for the pet game and to clearly illustrate it through UML diagrams and user interface mockups.
+The purpose of this documentation is to document the _functional and non-functional requirements_ for the pet game and to clearly illustrate it through UML diagrams and user interface mockups in order to create a better understanding of how this program will function as well as the modules that will be involved in it. 
+
+**Please note that all technical jargon will all be marked and explained in the table of terms section at the table of contents:**
 
 [[_TOC_]]
 
@@ -13,6 +15,8 @@ The purpose of this documentation is to document the functional and non-function
 | 1.2 | Nov 4th, 2023 | Kevin Lam | Corrected errors and fine-tuned everything |
 
 ## **Introduction**
+
+It is important, whenever one wishes to create any program, to recognize the goals that must be achieved upon the completion of the software, the requirements/goals of our pet game are elaborated in detail on our [requirements documentation](Requirements Documentation) page. This design documentation will take the planning a step further, and will provide 
 
 ## **Class Diagrams**
 
@@ -27,3 +31,5 @@ The purpose of this documentation is to document the functional and non-function
 ## **_Optional:_ Additional Diagrams**
 
 ## **Summary**
+
+## **Table of terms**
