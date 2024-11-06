@@ -9,3 +9,4 @@
 * [10/3/2024 Meeting Minutes](10/3/2024%20Meeting%20Minutes)
 * [10/9/2024 Meeting Minutes](10/9/2024%20Meeting%20Minutes)
 * [10/23/2024 Meeting Minutes](10/23/2024%20Meeting%20Minutes)
+* [11/6/2024 Meeting Minutes](11/6/2024 Meeting Minutes)
