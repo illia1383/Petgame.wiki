@@ -12,30 +12,27 @@
 
 ## Discussions
 
-* We can send TA an email about the design documentation to look over it
-* Try to start the coding part of the assignment ASAP
-* The plan for the next two weeks
-  * Starting the code and figuring out the specifics of everything
-  * Assigning tasks
+* Updated TA on progress and plan for the next part of the project
+* stat code early cuz it gets busy at the end of the week
 
 ## Tasks
 
 * King Ting Lam
-  * Task 1
+  * Everything else
 * Illa Lotfalian
-  * Task 1
+  * UML Diagram
 * Janathan Peters
-  * Task 1
+  * UML Diagram
 * James Zachary
-  * Task 1
+  * Wireframes
 * Celia Gi Lam Chan
-  * Task 1
+  * Wireframes
 
 </div>
 <div>
 
 ## Notes
 
-Optional, add as u please
+These meetings are very useful for helping us stay on track of task and due dates
 
 </div>
