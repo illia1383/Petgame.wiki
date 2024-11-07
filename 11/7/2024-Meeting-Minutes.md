@@ -1,4 +1,4 @@
-# Meeting at dd/mm/yyyy
+# Meeting at 7/11/2024
 
 <div>
 
@@ -16,7 +16,7 @@
 * Try to start the coding part of the assignment ASAP
 * The plan for the next two weeks
   * Starting the code and figuring out the specifics of everything
-  * Assigning tasks 
+  * Assigning tasks
 
 ## Tasks
 
