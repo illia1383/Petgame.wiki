@@ -22,7 +22,11 @@ It is important, whenever one wishes to create any program, to recognize the goa
 
 ## **Class Diagrams**
 
+[UML_Diagrams.pdf](uploads/3cf953ca6dc297665878a5385c215422/UML_Diagrams.pdf)
+
 ## **User Interface Mockup**
+
+[Wireframe.pdf](uploads/ee31df05a0c7dde0cd700064d14836c2/Wireframe.pdf)
 
 ## **File Formats**
 
@@ -40,7 +44,7 @@ All tests for our programs will also be conducted using JUnit.
 
 ## **Development Environment**
 
-As stated in file formats, one of the external tools/libraries that we are surely going to use is JavaFX, another one will likely be the java.time library for the sake of its time-related functions. We will organize and post all our work using GitLab and any meetings or communications will mostly be conducted using Discord. We did not specify any IDE that everyone will use at this moment, henceforth we will all be using the IDE of our preference to create code for our project.
+As stated in file formats, one of the external tools/libraries that we are surely going to use is JavaFX, another one will likely be the java.time library for the sake of its time-related functions. We will organize and post all our work using GitLab and any meetings or communications will mostly be conducted using Discord. We did not specify any IDE that everyone will use at this moment, henceforth we will all be using the IDE of our preference to create code for our project. We will be testing all our program components using JUnit, and JavaDoc will be used to document each part of our program. 
 
 ## **Patterns**
 
