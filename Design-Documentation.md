@@ -15,6 +15,7 @@ The purpose of this documentation is to document the _functional and non-functio
 | 1.2 | Nov 4th, 2024 | Kevin Lam | Added some details |
 | 1.3 | Nov 5th, 2024 | Kevin Lam | Added more details |
 | 1.4 | Nov 6th, 2024 | Kevin Lam | Added final draft 1.0 |
+| 1.5 | Nov 8th, 2024 | Team 48 | Inserted diagram/mockup |
 
 ## **Introduction**
 
@@ -22,7 +23,7 @@ It is important, whenever one wishes to create any program, to recognize the goa
 
 ## **Class Diagrams**
 
-[UML_Diagrams.pdf](uploads/3cf953ca6dc297665878a5385c215422/UML_Diagrams.pdf)
+UML_Diagrams-2.pdf
 
 ## **User Interface Mockup**
 
@@ -44,7 +45,7 @@ All tests for our programs will also be conducted using JUnit.
 
 ## **Development Environment**
 
-As stated in file formats, one of the external tools/libraries that we are surely going to use is JavaFX, another one will likely be the java.time library for the sake of its time-related functions. We will organize and post all our work using GitLab and any meetings or communications will mostly be conducted using Discord. We did not specify any IDE that everyone will use at this moment, henceforth we will all be using the IDE of our preference to create code for our project. We will be testing all our program components using JUnit, and JavaDoc will be used to document each part of our program. 
+As stated in file formats, one of the external tools/libraries that we are surely going to use is JavaFX, another one will likely be the java.time library for the sake of its time-related functions. We will organize and post all our work using GitLab and any meetings or communications will mostly be conducted using Discord. We did not specify any IDE that everyone will use at this moment, henceforth we will all be using the IDE of our preference to create code for our project. We will be testing all our program components using JUnit, and JavaDoc will be used to document each part of our program.
 
 ## **Patterns**
 
