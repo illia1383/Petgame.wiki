@@ -10,7 +10,7 @@ The purpose of this documentation is to document the _functional and non-functio
 
 | Version | Date | Authors | Summary of Change |
 |---------|------|---------|-------------------|
-| 1.0 | Oct 23rd, 2024 | Cecilia Chan | Created the format for the documentation |
+| 1.0 | Oct 23rd, 2024 | Celia Chan | Created the format for the documentation |
 | 1.1 | Nov 2th, 2024 | Kevin Lam | Inserted rough draft of the documentation |
 | 1.2 | Nov 4th, 2024 | Kevin Lam | Added some details |
 | 1.3 | Nov 5th, 2024 | Kevin Lam | Added more details |
