@@ -25,6 +25,8 @@ It is important, whenever one wishes to create any program, to recognize the goa
 
 UML_Diagrams-2.pdf
 
+[UML_Diagrams.pdf](uploads/39d5573dd630d72785e2f3d7bd376f01/UML_Diagrams.pdf)
+
 ## **User Interface Mockup**
 
 [Wireframe.pdf](uploads/ee31df05a0c7dde0cd700064d14836c2/Wireframe.pdf)
