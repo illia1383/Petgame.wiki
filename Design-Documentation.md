@@ -31,7 +31,7 @@ It is important, whenever one wishes to create any program, to recognize the goa
 
 ## **File Formats**
 
-This game will be made in Java, and _JavaScript_ will be used to create documentation of each class. To allow mouse-based interactions, we will use JavaFX as an extension. In addition to this, we must choose a format to encapsulate all the data that needs to be saved in our game, and among the options to use CSV, TSV, JSON or XML files, we ultimately choose to use _CSV_ for its easy formatting that happens to fit the base requirements of this game; we will be saving:
+This game will be made in Java, and _JavaScript_ will be used to create documentation of each class. To allow mouse-based interactions, we will use JavaSwing as an extension. In addition to this, we must choose a format to encapsulate all the data that needs to be saved in our game, and among the options to use CSV, TSV, JSON or XML files, we ultimately choose to use _CSV_ for its easy formatting that happens to fit the base requirements of this game; we will be saving:
 
 * Pet information whenever a new game file is created or updated via a player playing the game
   * Pet statistics (including name)
