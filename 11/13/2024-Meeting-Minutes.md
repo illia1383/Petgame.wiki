@@ -10,7 +10,7 @@
 
 ## Discussions
 
-* Begin coding 
+* Begin coding
 * 3 weeks till deadline
 
 ## Tasks
@@ -19,7 +19,7 @@ Requirements Documentation
 
 * King Ting Lam
   * Main game
-* Illia Lotfallian 
+* Illia Lotfallian
   * state
   * state manager
   * title
@@ -40,17 +40,17 @@ Requirements Documentation
 
 ## Notes
 
-* Java Swing instead of Swing
+* Java Swing instead of JavaFX
 * Research how to implement "Ticks" for time
 
-To Do 
+To Do
 
-* [ ] Pet (main class)  
-* [ ] Main screen (main class) 
-* [ ] State manager top of pyramid 
+* [ ] Pet (main class)
+* [ ] Main screen (main class)
+* [ ] State manager top of pyramid
 * [ ] Shop/Items
 * [ ] Pet Stuff
 * [ ] Choose Pet
 * [ ] choose Tutorial
 * [ ] choose Main game
-* [ ] Choose Title 
+* [ ] Choose Title
