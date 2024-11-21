@@ -15,16 +15,29 @@
 
 ## Tasks
 
+## No
+
 * King Ting Lam
-  * Everything else
-* Illa Lotfalian
-  * UML Diagram
-* Janathan Peters
-  * UML Diagram
+  * Main game
+* Illia Lotfallian
+  * state
+  * state manager
+  * title
+  * choose pet
+  * tutorial
+  * parental
+* Jonathan Peters
+  * state
+  * state manager
+  * title
+  * choose pet
+  * tutorial
+  * parental
 * James Zachary
-  * Wireframes
+  * shop
+  * items
 * Celia Gi Lam Chan
-  * Wireframes
+  * pet stuff
 
 ## Notes
 
