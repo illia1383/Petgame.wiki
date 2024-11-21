@@ -15,8 +15,6 @@
 
 ## Tasks
 
-## No
-
 * King Ting Lam
   * Main game
 * Illia Lotfallian
