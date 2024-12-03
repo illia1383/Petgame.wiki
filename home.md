@@ -28,4 +28,6 @@ This is the Wiki for Team 48 where our documents will be stored.
 
 [Requirements Documentation](Requirements%20Documentation)
 
-[Design Documentation](Design Documentation)
+[Design Documentation](Design%20Documentation)
+
+[Testing Documentation](Testing Documentation)
