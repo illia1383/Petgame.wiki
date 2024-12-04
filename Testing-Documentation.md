@@ -322,6 +322,8 @@ Save Game: https://docs.google.com/document/d/1SwtKr44VJM1caqVeNH81C4X2TXH9gl2-t
 
 StateManager: https://docs.google.com/document/d/1Z57KjMqP_HM6_adbutNMRindOwLGTCCYLT14BhEGh5k/edit?usp=sharing
 
+Totorial and Parental: https://docs.google.com/document/d/18inLKm4g6regJTGvv5zhMGz-DzaO6dgFGq6fBKNtnnA/edit?usp=sharing
+
 #### Integration Testing
 
 <table>
