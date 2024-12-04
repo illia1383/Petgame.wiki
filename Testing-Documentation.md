@@ -33,9 +33,9 @@
 
 ### Overview
 
-This project focuses on developing a virtual pet game. The game allows for users to care for a digital pet by performing various actions such as playing, feeding, exercising, sleeping, visiting the vet and gifting. Users can choose between three types of pets: a bear, a cat, or a dog, each with different attributes. The primary goal of the game is to maintain the pet's well-being. In addition, the game includes parental controls to manage playtime, enforce time limits and track play time. In case of the pet's dead, parental controls can also revive the pet. 
+This project focuses on developing a virtual pet game. The game allows for users to care for a digital pet by performing various actions such as playing, feeding, exercising, sleeping, visiting the vet and gifting. Users can choose between three types of pets: a bear, a cat, or a dog, each with different attributes. The primary goal of the game is to maintain the pet's well-being. In addition, the game includes parental controls to manage playtime, enforce time limits and track play time. In case of the pet's dead, parental controls can also revive the pet.
 
-### Objectives: 
+### Objectives:
 
 This project aims to apply the principles of software engineering towards a real-world problem. This will be done with the use of detailed models, such as UML and Activity diagrams, for our specific designs, a proper graphical user interface, using efficient Java code while making our design decision earlier as a team. Reflections of good or bad design decisions will be made over the course of this project.
 
@@ -49,5 +49,136 @@ Regarding the actual game, the main focus is responsibility. Players will be res
 * Tamagochi
 
 ## Test Plan
+
+<table>
+<tr>
+<td>
+
+**Test Case Name:**
+</td>
+<td>
+
+**_Pet Class Functional Test_**
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Case Description:**
+</td>
+<td>
+
+_This test will test the functionality of all the pet class methods._
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Steps:**
+</td>
+<td>
+
+_Using JUnit, each method was tested to make sure they output and do what they were supposed to do._
+
+_This was done by first creating an initial pet and giving it values. Then the getters for each value was tested along with the updateStats method to see if the attribute numbers had changed. In addition, the limits of each attribute was tested to check if the number could not exceed 0 and 100._
+
+_The boolean checks for the pet were tested using given attribute numbers and assertFalse to check if the boolean gave correct output._
+
+_Finally inventory was tested using the Items class to check if the pet held the correct amount of items and could remove them properly._
+
+_Birthday was also tested to make sure it was not null._
+</td>
+</tr>
+<tr>
+<td>
+
+**Pre-Requisites:**
+</td>
+<td>
+
+_Must have Item and Pet classes to test this successfully._
+</td>
+</tr>
+<tr>
+<td>
+
+**Expected Results:**
+</td>
+<td>
+
+_Every assertEquals should equal, every assertFalse should be False, every assertTrue should be True and every assertNotNull should be not null._
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Category:**
+</td>
+<td>
+
+_Unit Test._
+</td>
+</tr>
+<tr>
+<td>
+
+**Requirement:**
+</td>
+<td>
+
+_This satisifies the Pet requirements of being able to have attribute values that can be manipulated._
+</td>
+</tr>
+<tr>
+<td>
+
+**Automation:**
+</td>
+<td>
+
+_Using JUnit._
+</td>
+</tr>
+<tr>
+<td>
+
+**Date Run:**
+</td>
+<td>
+
+_November 30, 2024_
+</td>
+</tr>
+<tr>
+<td>
+
+**Pass/Fail:**
+</td>
+<td>
+
+_Passed._
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Results:**
+</td>
+<td>
+
+_Everything satisified the asserts for JUnit._
+</td>
+</tr>
+<tr>
+<td>
+
+**Remarks:**
+</td>
+<td>
+
+_No remarks, just note if the values of the pet get changed into different numbers, the test will not run correctly because the assertEquals's expected value is based on those specific numbers._
+</td>
+</tr>
+</table>
 
 ## Summary
