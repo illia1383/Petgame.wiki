@@ -50,6 +50,8 @@ Regarding the actual game, the main focus is responsibility. Players will be res
 
 ## Test Plan
 
+#### Unit Tests
+
 <table>
 <tr>
 <td>
@@ -304,6 +306,12 @@ _No remarks, just note if the values of the animals get changed into different n
 </tr>
 </table>
 
+#### Integration Testing
+
+#### Validation Testing
+
+#### System Testing
+
 ## Summary
 
-This Testing Documentation contains all of the tests used to validate the software. Each section outlines the specific test cases and expected outcomes of the tests to ensure the software meets al functional and non-functional requirements. 
+This Testing Documentation contains all of the tests used to validate the software. Each section outlines the specific test cases and expected outcomes of the tests to ensure the software meets al functional and non-functional requirements.
