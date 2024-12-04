@@ -308,6 +308,129 @@ _No remarks, just note if the values of the animals get changed into different n
 
 #### Integration Testing
 
+<table>
+<tr>
+<td>
+
+**Test Case Name:**
+</td>
+<td>
+
+**_Shop-Pet Interaction_**
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Case Description:**
+</td>
+<td>
+
+_These tests check to see if the items from the shop have successfully been added to the inventory of the pet_
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Steps:**
+</td>
+<td>
+
+_Using JUnit, first the pet and item gets initialized with their attribute values. Then the item gets added to the inventory using addItem and, assertsEqual checks if the item is in the inventory. Then incremention of the item is checked. Next the removeItem method gets tested. assertsTrue makes sure that the function returns the correct and assertsEqual makes sure that the item is successfully removed._
+</td>
+</tr>
+<tr>
+<td>
+
+**Pre-Requisites:**
+</td>
+<td>
+
+_Must have Pet and Item classes for the test to work._
+</td>
+</tr>
+<tr>
+<td>
+
+**Expected Results:**
+</td>
+<td>
+
+_Every assertEquals should equal and every assertTrue should be True._
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Category:**
+</td>
+<td>
+
+_Integration Testing_
+</td>
+</tr>
+<tr>
+<td>
+
+**Requirement:**
+</td>
+<td>
+
+_This satisifies the Pet and Shop requirements of being able to buy an item from the shop and successfully keeping the item within the pet's inventory._
+</td>
+</tr>
+<tr>
+<td>
+
+**Automation:**
+</td>
+<td>
+
+_Using JUnit._
+</td>
+</tr>
+<tr>
+<td>
+
+**Date Run:**
+</td>
+<td>
+
+_November 30, 2024_
+</td>
+</tr>
+<tr>
+<td>
+
+**Pass/Fail:**
+</td>
+<td>
+
+_Passed._
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Results:**
+</td>
+<td>
+
+_Everything satisified the asserts for JUnit._
+</td>
+</tr>
+<tr>
+<td>
+
+**Remarks:**
+</td>
+<td>
+
+_No remarks._
+</td>
+</tr>
+</table>
+
 #### Validation Testing
 
 #### System Testing
