@@ -96,7 +96,7 @@ _Birthday was also tested to make sure it was not null._
 </td>
 <td>
 
-_Must have Item and Pet classes to test this successfully. In addition, JUnit Jupiter was used to test the class_                                                                           
+_Must have Item and Pet classes to test this successfully. In addition, JUnit Jupiter was used to test the class_
 </td>
 </tr>
 <tr>
@@ -305,3 +305,5 @@ _No remarks, just note if the values of the animals get changed into different n
 </table>
 
 ## Summary
+
+This Testing Documentation contains all of the tests used to validate the software. Each section outlines the specific test cases and expected outcomes of the tests to ensure the software meets al functional and non-functional requirements. 
