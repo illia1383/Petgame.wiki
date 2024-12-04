@@ -322,7 +322,7 @@ Save Game: https://docs.google.com/document/d/1SwtKr44VJM1caqVeNH81C4X2TXH9gl2-t
 
 StateManager: https://docs.google.com/document/d/1Z57KjMqP_HM6_adbutNMRindOwLGTCCYLT14BhEGh5k/edit?usp=sharing
 
-Totorial and Parental: https://docs.google.com/document/d/18inLKm4g6regJTGvv5zhMGz-DzaO6dgFGq6fBKNtnnA/edit?usp=sharing
+Tutorial and Parental: https://docs.google.com/document/d/18inLKm4g6regJTGvv5zhMGz-DzaO6dgFGq6fBKNtnnA/edit?usp=sharing
 
 #### Integration Testing
 
@@ -581,6 +581,145 @@ _No remarks._
 </table>
 
 #### System Testing
+
+<table>
+<tr>
+<td>
+
+**Test Case Name:**
+</td>
+<td>
+
+**_Full Game Functionality Test_**
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Case Description:**
+</td>
+<td>This tests verifies that the game functions work together as a whole and integrates all the components and system elements from the main game pet interactions to parental controls and the state changes like tutorial to the main screen.</td>
+</tr>
+<tr>
+<td>
+
+**Test Steps:**
+</td>
+<td>
+
+_To test this:_
+
+ 1. Launch the game from the method in StateManager
+ 2. Click start game
+ 3. Choose a pet from Car, Bear or Dog
+ 4. Click through the tutorial
+ 5. Use the buttons below and the keyboard buttons for the activities to interact with the pet
+ 6. Monitor the pet's attributes and check if they update correctly after each activity
+ 7. Then make sure the sprites change once the attributes reach a certain point. Around 40 or less, depending on the attribute. 
+ 8. If user wants to exit press the save/load button
+ 9. If the pet dies the save/load button should automatically appear
+10. Check if the load button doesn't work if the pet is dead
+11. Go to the parental controls and test the password, if the password is wrong, it should not go in. Only when the password is right the controls can be accessed.
+12. Click revive pet to revive the dead pet
+13. Click the user statistics to check play time 
+14. Set a playtime limit
+15. Try playing a game during that time
+16. Load the pet to see if the pet is alive
+17. Exit the game to check if the game closes smoothly
+</td>
+</tr>
+<tr>
+<td>
+
+**Pre-Requisites:**
+</td>
+<td>
+
+_Must have all the code for this to work_
+</td>
+</tr>
+<tr>
+<td>
+
+**Expected Results:**
+</td>
+<td>
+
+_The pet attributes must update accurately after each action, Inventory contains what the user bought and are used properly, parental controls restrict gameplay, track time and revive pet as expected, the game exits smoothly_
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Category:**
+</td>
+<td>
+
+_System Testing_
+</td>
+</tr>
+<tr>
+<td>
+
+**Requirement:**
+</td>
+<td>
+
+_This satisifies the requirement of being able to interact with the pet with feed, sleep, play, go to the vet, gift and exercise activites. It also ensures parental controls work as needed and there are no major bugs or errors within the code._
+</td>
+</tr>
+<tr>
+<td>
+
+**Automation:**
+</td>
+<td>
+
+_Manually tested._
+</td>
+</tr>
+<tr>
+<td>
+
+**Date Run:**
+</td>
+<td>
+
+_December 1, 2024_
+</td>
+</tr>
+<tr>
+<td>
+
+**Pass/Fail:**
+</td>
+<td>
+
+_Passed._
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Results:**
+</td>
+<td>
+
+_The tests executed successfully with the outputs matching expected results._
+</td>
+</tr>
+<tr>
+<td>
+
+**Remarks:**
+</td>
+<td>
+
+_No remarks._
+</td>
+</tr>
+</table>
+
 
 ## Summary
 
