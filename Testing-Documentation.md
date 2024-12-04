@@ -312,6 +312,225 @@ _No remarks, just note if the values of the animals get changed into different n
 </tr>
 </table>
 
+<table>
+<tr>
+<td>
+
+**Test Case Name:**
+</td>
+<td>
+
+**Item Functional Test**
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Case Description:**
+</td>
+<td>
+
+_This test validates the functionality of the Items class methods and attributes._
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Steps:**
+</td>
+<td>
+
+_Instantiate multiple Items objects with varying attributes. Validate getters (getName, getPrice, getQuantity, getFoodBoost, getHappyBoost) using assertions. Use the use method on a Pet object with different hunger and happiness states, verifying stat updates. Validate behavior of use method when food boost or happiness boost is applied, and when not applicable. Retrieve an Items object using getItemByName and validate it matches the correct instance. Test retrieval with both valid and invalid names. Confirm that the static list allItems contains all created Items objects._
+</td>
+</tr>
+<tr>
+<td>
+
+**Pre-Requisites:**
+</td>
+<td>
+
+_Pet class must be available with updateStats, isHungry, and isHappy methods implemented._
+</td>
+</tr>
+<tr>
+<td>
+
+**Expected Results:**
+</td>
+<td>
+
+_All getters return the correct values. use method updates Pet stats correctly based on the boosts provided and handles cases where boosts are not applicable gracefully. getItemByName returns the correct Items object for valid names and null for invalid names. The allItems list contains all created Items objects._
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Category:**
+</td>
+<td>Unit Test</td>
+</tr>
+<tr>
+<td>
+
+**Requirement:**
+</td>
+<td>
+
+_Satisfies the Items class functionality requirements for creating, retrieving, and using items._
+</td>
+</tr>
+<tr>
+<td>
+
+**Automation:**
+</td>
+<td>
+
+_Using JUnit._
+</td>
+</tr>
+<tr>
+<td>
+
+**Date Run:**
+</td>
+<td>December 1, 2024</td>
+</tr>
+<tr>
+<td>
+
+**Pass/Fail:**
+</td>
+<td>
+
+_Passed._
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Results:**
+</td>
+<td>All getters returned the expected values. use method updated Pet stats correctly and handled invalid cases appropriately. getItemByName successfully retrieved items or returned null when applicable. allItems contained all created Items objects.</td>
+</tr>
+<tr>
+<td>
+
+**Remarks:**
+</td>
+<td>
+
+_Note: Ensure that the Pet class stats match the values expected during testing._
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+**Test Case Name:**
+</td>
+<td>
+
+**Shop Functional Test**
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Case Description:**
+</td>
+<td>
+
+_This test validates the functionality of the Shop class, including its rendering, item purchase, and updates._
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Steps:**
+</td>
+<td>Use @BeforeEach to initialize a Pet object with attributes such as money, stats, and an inventory and initialize an Items object with attributes such as name, price, and boosts. Check if the Pet has enough money to buy the item, educt the item's price from the Pet's money, and add the item to the Pet's inventory. Validate that the Pet's money is correctly deducted after the purchase, then check the inventory reflects the correct quantity of the purchased item.</td>
+</tr>
+<tr>
+<td>
+
+**Pre-Requisites:**
+</td>
+<td>
+
+_Pet class with methods: getMoney, setMoney, addItem, and getInventory. Items class with methods: getPrice, getName._
+</td>
+</tr>
+<tr>
+<td>
+
+**Expected Results:**
+</td>
+<td>The Pet's money is reduced by the item's price after the purchase. The item is added to the Pet's inventory. The inventory shows the correct quantity of the purchased item.</td>
+</tr>
+<tr>
+<td>
+
+**Test Category:**
+</td>
+<td>Unit Test</td>
+</tr>
+<tr>
+<td>
+
+**Requirement:**
+</td>
+<td>
+
+_Ensures the Shop class can handle item purchases and update the Pet attributes and inventory correctly._
+</td>
+</tr>
+<tr>
+<td>
+
+**Automation:**
+</td>
+<td>
+
+_Using JUnit._
+</td>
+</tr>
+<tr>
+<td>
+
+**Date Run:**
+</td>
+<td>December 1, 2024</td>
+</tr>
+<tr>
+<td>
+
+**Pass/Fail:**
+</td>
+<td>
+
+_Passed._
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Results:**
+</td>
+<td>The pet's money was correctly reduced from 50 to 40 after the purchase. The item "Food" was successfully added to the inventory. The inventory reflected the correct quantity of the purchased item.</td>
+</tr>
+<tr>
+<td>
+
+**Remarks:**
+</td>
+<td>Ensure inventory handling supports additional item purchases without overwriting existing quantities.</td>
+</tr>
+</table>
+
 Title: https://docs.google.com/document/d/1Va5j9gf3AFAOMq8tEWHIj0mS1ttVdn4SKbMDlgtSyxg/edit?usp=sharing
 
 Choose Pet: https://docs.google.com/document/d/1PVoVihCh3DIkfs4c8Zkvhj12_5iZtXMjmRE0YyXq6UQ/edit?usp=sharing
@@ -615,13 +834,13 @@ _To test this:_
  4. Click through the tutorial
  5. Use the buttons below and the keyboard buttons for the activities to interact with the pet
  6. Monitor the pet's attributes and check if they update correctly after each activity
- 7. Then make sure the sprites change once the attributes reach a certain point. Around 40 or less, depending on the attribute. 
+ 7. Then make sure the sprites change once the attributes reach a certain point. Around 40 or less, depending on the attribute.
  8. If user wants to exit press the save/load button
  9. If the pet dies the save/load button should automatically appear
 10. Check if the load button doesn't work if the pet is dead
 11. Go to the parental controls and test the password, if the password is wrong, it should not go in. Only when the password is right the controls can be accessed.
 12. Click revive pet to revive the dead pet
-13. Click the user statistics to check play time 
+13. Click the user statistics to check play time
 14. Set a playtime limit
 15. Try playing a game during that time
 16. Load the pet to see if the pet is alive
@@ -719,7 +938,6 @@ _No remarks._
 </td>
 </tr>
 </table>
-
 
 ## Summary
 
