@@ -531,6 +531,123 @@ _Passed._
 </tr>
 </table>
 
+<table>
+<tr>
+<td>
+
+**Test Case Name:**
+</td>
+<td>
+
+**_MainGame Class Functional Test_**
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Case Description:**
+</td>
+<td>
+
+_This test validates the functionality of the Pet class, ensuring accurate rendering of pet attributes, proper updates to hunger and happiness levels based on actions, and the correct application of care actions such as feeding or playing. It verifies that the class behaves as intended under various scenarios, maintaining logical consistency and reflecting changes accurately in the simulation._
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Steps:**
+</td>
+<td>Using JUnit and JavaSwing, the initialization of each pet and the rendering of their attributes were tested. Since the attributes such as hunger and happiness default to predetermined values, they were not initially set. However, to test the rendering of the pet's emotional states, these values were updated dynamically, and the corresponding sprite paths were verified to ensure the correct visual representation of each state was displayed accurately.</td>
+</tr>
+<tr>
+<td>
+
+**Pre-Requisites:**
+</td>
+<td>Must have the Shop class and the associated item classes (e.g., Toy, Food, Accessory) to test the functionality of rendering, item purchase, and inventory updates successfully.</td>
+</tr>
+<tr>
+<td>
+
+**Expected Results:**
+</td>
+<td>
+
+_All assertions using assertEquals should match the expected values, and all assertions using assertTrue should evaluate to true. The Shop class should render correctly, items should be purchasable, and inventory should update as expected after each transaction._
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Category:**
+</td>
+<td>
+
+_Unit Test_
+</td>
+</tr>
+<tr>
+<td>
+
+**Requirement:**
+</td>
+<td>
+
+_This satisfies the Pet requirements by ensuring that each animal has a sprite representation and displays different sprites based on changes to health, happiness, hunger, and sleep levels. Additionally, it meets the requirement of having unique pet attributes (such as names and values) for each individual pet. Each pet's sprite should update appropriately according to the pet's emotional or physical state, reflecting the changes in their attributes over time._
+</td>
+</tr>
+<tr>
+<td>
+
+**Automation:**
+</td>
+<td>
+
+_Using JUnit._
+</td>
+</tr>
+<tr>
+<td>
+
+**Date Run:**
+</td>
+<td>
+
+_December 4, 2024_
+</td>
+</tr>
+<tr>
+<td>
+
+**Pass/Fail:**
+</td>
+<td>
+
+_Passed._
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Results:**
+</td>
+<td>
+
+_All test cases successfully passed, with all assertions (assertEquals and assertTrue) validating as expected. The functionality for updating and rendering the pet attributes, including health, happiness, hunger, and sleep, was correctly implemented, and the appropriate sprites were displayed for each state. No errors or failures occurred during testing, confirming that the implementation meets the specified requirements._
+</td>
+</tr>
+<tr>
+<td>
+
+**Remarks:**
+</td>
+<td>
+
+_No additional remarks. However, please note that if the values of the animals' attributes are changed to different numbers, the test may fail. This is because the assertEquals expected values are based on specific numbers set during the tests. Any modification to these values will require corresponding updates to the expected results in the test cases._
+</td>
+</tr>
+</table>
+
 Title: https://docs.google.com/document/d/1Va5j9gf3AFAOMq8tEWHIj0mS1ttVdn4SKbMDlgtSyxg/edit?usp=sharing
 
 Choose Pet: https://docs.google.com/document/d/1PVoVihCh3DIkfs4c8Zkvhj12_5iZtXMjmRE0YyXq6UQ/edit?usp=sharing
