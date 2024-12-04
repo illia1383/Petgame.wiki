@@ -433,6 +433,127 @@ _No remarks._
 
 #### Validation Testing
 
+<table>
+<tr>
+<td>
+
+**Test Case Name:**
+</td>
+<td>
+
+**_Pet Attribute Management_**
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Case Description:**
+</td>
+<td>Checks if the pet attributes of the animal; hunger, happiness, sleep and hunger stay within the defined range of 0 to 100 and increment/decrement when interacted with</td>
+</tr>
+<tr>
+<td>
+
+**Test Steps:**
+</td>
+<td>
+
+Did this by:
+
+1. Feeding the pet when the hunger attribute is at 0
+2. Feeding the pet when hunger attribute is at 100
+3. Letting the pet perform the activites that modify its attributes
+</td>
+</tr>
+<tr>
+<td>
+
+**Pre-Requisites:**
+</td>
+<td>
+
+_Must have all the code for this to work._
+</td>
+</tr>
+<tr>
+<td>
+
+**Expected Results:**
+</td>
+<td>
+
+_Hunger remains within the 0 to 100 range and all the activites successfully manipulate the attribute values of the pet._
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Category:**
+</td>
+<td>
+
+_Validation Test_
+</td>
+</tr>
+<tr>
+<td>
+
+**Requirement:**
+</td>
+<td>
+
+_This satisifies the Pet requirements of being able to interact with the pet and make it do activites such as exercise, go to the vet, sleep, feed, gift and play._
+</td>
+</tr>
+<tr>
+<td>
+
+**Automation:**
+</td>
+<td>Manually ran by a human.</td>
+</tr>
+<tr>
+<td>
+
+**Date Run:**
+</td>
+<td>
+
+_December 1, 2024_
+</td>
+</tr>
+<tr>
+<td>
+
+**Pass/Fail:**
+</td>
+<td>
+
+_Passed._
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Results:**
+</td>
+<td>
+
+_Everything worked accordingly and as expected._
+</td>
+</tr>
+<tr>
+<td>
+
+**Remarks:**
+</td>
+<td>
+
+_No remarks._
+</td>
+</tr>
+</table>
+
 #### System Testing
 
 ## Summary
