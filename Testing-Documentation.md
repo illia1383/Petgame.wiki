@@ -25,6 +25,12 @@
 <td> Celia Chan</td>
 <td> Creating the Document</td>
 </tr>
+<tr>
+<td>2.0</td>
+<td>12/3/2024</td>
+<td>Celia Chan</td>
+<td>Adding tests cases, headers and the summary</td>
+</tr>
 </table>
 
 [[_TOC_]]
@@ -306,7 +312,7 @@ _No remarks, just note if the values of the animals get changed into different n
 </tr>
 </table>
 
-Unit Tests for Title: https://docs.google.com/document/d/1Va5j9gf3AFAOMq8tEWHIj0mS1ttVdn4SKbMDlgtSyxg/edit?usp=sharing
+Title: https://docs.google.com/document/d/1Va5j9gf3AFAOMq8tEWHIj0mS1ttVdn4SKbMDlgtSyxg/edit?usp=sharing
 
 Choose Pet: https://docs.google.com/document/d/1PVoVihCh3DIkfs4c8Zkvhj12_5iZtXMjmRE0YyXq6UQ/edit?usp=sharing
 
@@ -444,6 +450,133 @@ _No remarks._
 https://docs.google.com/document/d/1FsWW7-JKKqb73nmnlbFcbqhqI4w9CPTjmVL8iisCUHI/edit?usp=sharing
 
 #### Validation Testing
+
+<table>
+<tr>
+<td>
+
+**Test Case Name:**
+</td>
+<td>
+
+**_Pet attributes Management_**
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Case Description:**
+</td>
+<td>
+
+_Checks to see if the pet attributes; Hunger, Health, Happiness and Sleep stay within the defined range of 0 to 100 and get manipulated successfully by the activities_
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Steps:**
+</td>
+<td>
+
+_To test this:_
+
+1. Feed the pet when the hunger attribute is at 0
+2. Feed the pet when the hunger attribute is at 100
+3. Perform the other activites to modify the pet
+</td>
+</tr>
+<tr>
+<td>
+
+**Pre-Requisites:**
+</td>
+<td>
+
+_Must have all the code for this to work_
+</td>
+</tr>
+<tr>
+<td>
+
+**Expected Results:**
+</td>
+<td>
+
+_The hunger remains within the 0 to 100 range and the activities of the pet; feed, sleep, play, go to vet, gift and exercise successfully increment/decrement the pet attributes_
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Category:**
+</td>
+<td>
+
+_Validation Testing_
+</td>
+</tr>
+<tr>
+<td>
+
+**Requirement:**
+</td>
+<td>
+
+_This satisifies the requirement of being able to interact with the pet with feed, sleep, play, go to the vet, gift and exercise activites._
+</td>
+</tr>
+<tr>
+<td>
+
+**Automation:**
+</td>
+<td>
+
+_Manually tested._
+</td>
+</tr>
+<tr>
+<td>
+
+**Date Run:**
+</td>
+<td>
+
+_December 1, 2024_
+</td>
+</tr>
+<tr>
+<td>
+
+**Pass/Fail:**
+</td>
+<td>
+
+_Passed._
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Results:**
+</td>
+<td>
+
+_The tests executed successfully with the outputs matching expected results._
+</td>
+</tr>
+<tr>
+<td>
+
+**Remarks:**
+</td>
+<td>
+
+_No remarks._
+</td>
+</tr>
+</table>
 
 #### System Testing
 
