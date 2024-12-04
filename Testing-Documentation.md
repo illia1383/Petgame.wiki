@@ -191,7 +191,7 @@ _No remarks, just note if the values of the pet get changed into different numbe
 </td>
 <td>
 
-**_Individiual Animals Class Functional Test_**
+**_Individual Animals Class Functional Test_**
 </td>
 </tr>
 <tr>
