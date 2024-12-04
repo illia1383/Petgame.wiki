@@ -96,7 +96,7 @@ _Birthday was also tested to make sure it was not null._
 </td>
 <td>
 
-_Must have Item and Pet classes to test this successfully._
+_Must have Item and Pet classes to test this successfully. In addition, JUnit Jupiter was used to test the class_                                                                           
 </td>
 </tr>
 <tr>
@@ -177,6 +177,129 @@ _Everything satisified the asserts for JUnit._
 <td>
 
 _No remarks, just note if the values of the pet get changed into different numbers, the test will not run correctly because the assertEquals's expected value is based on those specific numbers._
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+**Test Case Name:**
+</td>
+<td>
+
+**_Individiual Animals Class Functional Test_**
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Case Description:**
+</td>
+<td>
+
+_These tests will be testing the dog, cat and bear individually. Just putting it in the same test case because the tests are identical except for the attribute value number of each pet_
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Steps:**
+</td>
+<td>
+
+_Using JUnit and Javaswing, the intialization of each animal and the rendering of each animal was tested. Due to the attributes being default values on each animal, that was not set. However to test for rendering the animal's emotional states, the values were updated for each animal and the path was checked to see if the right sprite path is used._
+</td>
+</tr>
+<tr>
+<td>
+
+**Pre-Requisites:**
+</td>
+<td>
+
+_Must have Pet and each individual animal classes; Dog, Cat and Bear to test these successfully._
+</td>
+</tr>
+<tr>
+<td>
+
+**Expected Results:**
+</td>
+<td>
+
+_Every assertEquals should equal and every assertTrue should be True._
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Category:**
+</td>
+<td>
+
+_Unit Test. (DogTest, BearTest and CatTest)_
+</td>
+</tr>
+<tr>
+<td>
+
+**Requirement:**
+</td>
+<td>
+
+_This satisifies the Pet requirements of being able to have a sprite for the animal as well as different sprites when health, happiness, hunger and sleep goes down. It also satisifies the requirement to have different pet attribute values and names for each pet._
+</td>
+</tr>
+<tr>
+<td>
+
+**Automation:**
+</td>
+<td>
+
+_Using JUnit._
+</td>
+</tr>
+<tr>
+<td>
+
+**Date Run:**
+</td>
+<td>
+
+_November 30, 2024_
+</td>
+</tr>
+<tr>
+<td>
+
+**Pass/Fail:**
+</td>
+<td>
+
+_Passed._
+</td>
+</tr>
+<tr>
+<td>
+
+**Test Results:**
+</td>
+<td>
+
+_Everything satisified the asserts for JUnit._
+</td>
+</tr>
+<tr>
+<td>
+
+**Remarks:**
+</td>
+<td>
+
+_No remarks, just note if the values of the animals get changed into different numbers, the test will not run correctly because the assertEquals's expected value is based on those specific numbers._
 </td>
 </tr>
 </table>
