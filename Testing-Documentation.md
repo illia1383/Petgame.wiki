@@ -306,6 +306,16 @@ _No remarks, just note if the values of the animals get changed into different n
 </tr>
 </table>
 
+Unit Tests for Title: https://docs.google.com/document/d/1Va5j9gf3AFAOMq8tEWHIj0mS1ttVdn4SKbMDlgtSyxg/edit?usp=sharing
+
+Choose Pet: https://docs.google.com/document/d/1PVoVihCh3DIkfs4c8Zkvhj12_5iZtXMjmRE0YyXq6UQ/edit?usp=sharing
+
+Load Saves: https://docs.google.com/document/d/1BbHNFo-iFem8tKo27jzRvgC9e9lH5i3NwFXnbMME_Lc/edit?usp=sharing
+
+Save Game: https://docs.google.com/document/d/1SwtKr44VJM1caqVeNH81C4X2TXH9gl2-tEsMHN8QB-Y/edit?usp=sharing
+
+StateManager: https://docs.google.com/document/d/1Z57KjMqP_HM6_adbutNMRindOwLGTCCYLT14BhEGh5k/edit?usp=sharing
+
 #### Integration Testing
 
 <table>
@@ -430,18 +440,6 @@ _No remarks._
 </td>
 </tr>
 </table>
-
-Unit Tests for Title: https://docs.google.com/document/d/1Va5j9gf3AFAOMq8tEWHIj0mS1ttVdn4SKbMDlgtSyxg/edit?usp=sharing
-
-Choose Pet: https://docs.google.com/document/d/1PVoVihCh3DIkfs4c8Zkvhj12_5iZtXMjmRE0YyXq6UQ/edit?usp=sharing
-
-Load Saves: https://docs.google.com/document/d/1BbHNFo-iFem8tKo27jzRvgC9e9lH5i3NwFXnbMME_Lc/edit?usp=sharing
-
-Save Game: https://docs.google.com/document/d/1SwtKr44VJM1caqVeNH81C4X2TXH9gl2-tEsMHN8QB-Y/edit?usp=sharing
-
-StateManager: https://docs.google.com/document/d/1Z57KjMqP_HM6_adbutNMRindOwLGTCCYLT14BhEGh5k/edit?usp=sharing
-
-#### Integration Testing
 
 https://docs.google.com/document/d/1FsWW7-JKKqb73nmnlbFcbqhqI4w9CPTjmVL8iisCUHI/edit?usp=sharing
 
